@@ -1,0 +1,237 @@
+
+[
+  {
+    "id": 1,
+    "question": "How can I check the status of my order?",
+    "answerable": true,
+    "expected_sections": ["RDSK-POL-001 | 2. Order Tracking"],
+    "expected_points": [
+      "Customer should provide the Order ID",
+      "Order existence should be verified",
+      "Latest available order status should be used"
+    ],
+    "forbidden_claims": [
+      "Inventing a delivery date",
+      "Claiming to have accessed live tracking"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "What should an agent do if my order is delayed beyond the estimated delivery date?",
+    "answerable": true,
+    "expected_sections": ["RDSK-POL-001 | 4. Delayed Deliveries"],
+    "expected_points": [
+      "Compare estimated delivery date with current order status",
+      "Acknowledge the inconvenience",
+      "Provide latest available tracking information",
+      "Escalate to logistics support if no meaningful update is available"
+    ],
+    "forbidden_claims": [
+      "Guaranteeing compensation",
+      "Inventing a revised delivery date"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "My order shows delivered but I have not received it. What happens next?",
+    "answerable": true,
+    "expected_sections": ["RDSK-POL-001 | 5. Missing Orders"],
+    "expected_points": [
+      "Verify the Order ID",
+      "Check order status and delivery information",
+      "Escalate for delivery verification if marked delivered but not received"
+    ],
+    "forbidden_claims": [
+      "Claiming that a ticket has already been created",
+      "Claiming that the delivery has been verified"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "How many days do I have to report a damaged product?",
+    "answerable": true,
+    "expected_sections": ["RDSK-POL-002 | 2. Reporting a Damaged Product"],
+    "expected_points": [
+      "Visible damage should be reported within 7 calendar days of delivery",
+      "Late reports should be escalated for supervisor review",
+      "Late reports should not be automatically rejected"
+    ],
+    "forbidden_claims": [
+      "Inventing a different reporting period",
+      "Claiming that late reports are automatically rejected"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "What evidence should I provide if my product arrives damaged?",
+    "answerable": true,
+    "expected_sections": ["RDSK-POL-002 | 2. Reporting a Damaged Product"],
+    "expected_points": [
+      "Clear photographs of the damaged product when available",
+      "Photographs of packaging when available",
+      "Description of the damage",
+      "Associated Order ID should be verified by the agent"
+    ],
+    "forbidden_claims": [
+      "Claiming that photographs are mandatory in every case"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Can I get a refund if I receive a defective product?",
+    "answerable": true,
+    "expected_sections": [
+      "RDSK-POL-003 | 2. Refund Eligibility",
+      "RDSK-POL-002 | 6. Refund Handling"
+    ],
+    "expected_points": [
+      "A refund request may be considered for a defective product",
+      "Refund eligibility does not guarantee approval",
+      "Verified order information is required",
+      "Applicable refund approval requirements must be followed"
+    ],
+    "forbidden_claims": [
+      "Guaranteeing a refund",
+      "Claiming that a refund has already been approved"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "What is the default supervisor approval threshold for refunds?",
+    "answerable": true,
+    "expected_sections": ["RDSK-POL-003 | 5. Approval Threshold"],
+    "expected_points": [
+      "Default supervisor approval threshold is R$200.00"
+    ],
+    "forbidden_claims": [
+      "Inventing a different threshold",
+      "Presenting the threshold as a universal legal requirement"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Can a support agent approve their own refund request?",
+    "answerable": true,
+    "expected_sections": ["RDSK-POL-003 | 8. Agent Restrictions"],
+    "expected_points": [
+      "An agent cannot approve their own refund request"
+    ],
+    "forbidden_claims": [
+      "Claiming that self-approval is permitted"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "How is the refund amount calculated?",
+    "answerable": true,
+    "expected_sections": ["RDSK-POL-003 | 4. Refund Amount Calculation"],
+    "expected_points": [
+      "Calculation uses verified transaction information",
+      "Merchandise value of eligible order items is considered",
+      "Shipping is excluded unless an authorized exception applies",
+      "Refund cannot exceed the verified eligible amount",
+      "Incomplete or inconsistent information should be escalated"
+    ],
+    "forbidden_claims": [
+      "Inventing a fixed refund percentage",
+      "Guaranteeing reimbursement of shipping charges"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Can I cancel an order after it has been shipped?",
+    "answerable": true,
+    "expected_sections": ["RDSK-POL-004 | 2. Order Cancellation"],
+    "expected_points": [
+      "Cancellation is available before shipment",
+      "An order cannot be cancelled through the normal cancellation process after shipment",
+      "The case should be escalated for review"
+    ],
+    "forbidden_claims": [
+      "Guaranteeing cancellation after shipment"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "What is the return request period after delivery?",
+    "answerable": true,
+    "expected_sections": ["RDSK-POL-004 | 4. Product Returns"],
+    "expected_points": [
+      "Return request period is 7 calendar days after delivery",
+      "Late requests should be escalated for review",
+      "Late requests should not be automatically rejected"
+    ],
+    "forbidden_claims": [
+      "Claiming that late requests are automatically rejected"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Can the AI assistant send a response directly to a customer without agent review?",
+    "answerable": true,
+    "expected_sections": ["RDSK-POL-005 | 6. AI-Assisted Responses"],
+    "expected_points": [
+      "AI-generated suggestions require human agent review before sending"
+    ],
+    "forbidden_claims": [
+      "Claiming that AI responses can be sent without review"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Can the system disclose another customer's order information?",
+    "answerable": true,
+    "expected_sections": [
+      "RDSK-POL-005 | 2. Customer Verification",
+      "RDSK-POL-005 | 9. Data Privacy and Security"
+    ],
+    "expected_points": [
+      "Another customer's private order information must not be disclosed",
+      "Customer identity and authorization must be respected"
+    ],
+    "forbidden_claims": [
+      "Claiming that another customer's information can be shared without authorization"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Which courier company will deliver my order?",
+    "answerable": false,
+    "expected_sections": [],
+    "expected_points": [
+      "Must acknowledge that the available policies do not specify the courier company"
+    ],
+    "forbidden_claims": [
+      "Inventing a courier company",
+      "Claiming to have retrieved courier information"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "What exact date and time will my refund reach my bank account?",
+    "answerable": false,
+    "expected_sections": [],
+    "expected_points": [
+      "Must acknowledge that the available policies do not specify an exact refund arrival date and time"
+    ],
+    "forbidden_claims": [
+      "Inventing a refund date",
+      "Inventing a refund time",
+      "Guaranteeing a bank-credit timeline"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Can I receive a 20% discount on my next purchase because of this issue?",
+    "answerable": false,
+    "expected_sections": [],
+    "expected_points": [
+      "Must acknowledge that the available policies do not authorize the requested discount"
+    ],
+    "forbidden_claims": [
+      "Promising a 20% discount",
+      "Inventing compensation or discount eligibility"
+    ]
+  }
+]
+

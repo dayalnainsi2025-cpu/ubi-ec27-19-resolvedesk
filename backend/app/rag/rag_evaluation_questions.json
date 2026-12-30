@@ -1,0 +1,115 @@
+
+[
+  {
+    "id": 1,
+    "question": "How can I check the status of my order?",
+    "expected_policy": "RDSK-POL-001",
+    "expected_section": "2. Order Tracking",
+    "answerable": true
+  },
+  {
+    "id": 2,
+    "question": "What should an agent do if my order is delayed beyond the estimated delivery date?",
+    "expected_policy": "RDSK-POL-001",
+    "expected_section": "4. Delayed Deliveries",
+    "answerable": true
+  },
+  {
+    "id": 3,
+    "question": "My order shows delivered but I have not received it. What happens next?",
+    "expected_policy": "RDSK-POL-001",
+    "expected_section": "5. Missing Orders",
+    "answerable": true
+  },
+  {
+    "id": 4,
+    "question": "How many days do I have to report a damaged product?",
+    "expected_policy": "RDSK-POL-002",
+    "expected_section": "2. Reporting a Damaged Product",
+    "answerable": true
+  },
+  {
+    "id": 5,
+    "question": "What evidence should I provide if my product arrives damaged?",
+    "expected_policy": "RDSK-POL-002",
+    "expected_section": "2. Reporting a Damaged Product",
+    "answerable": true
+  },
+  {
+    "id": 6,
+    "question": "Can I get a refund if I receive a defective product?",
+    "expected_policy": "RDSK-POL-003",
+    "expected_section": "2. Refund Eligibility",
+    "answerable": true
+  },
+  {
+    "id": 7,
+    "question": "What is the default supervisor approval threshold for refunds?",
+    "expected_policy": "RDSK-POL-003",
+    "expected_section": "5. Approval Threshold",
+    "answerable": true
+  },
+  {
+    "id": 8,
+    "question": "Can a support agent approve their own refund request?",
+    "expected_policy": "RDSK-POL-003",
+    "expected_section": "8. Agent Restrictions",
+    "answerable": true
+  },
+  {
+    "id": 9,
+    "question": "How is the refund amount calculated?",
+    "expected_policy": "RDSK-POL-003",
+    "expected_section": "4. Refund Amount Calculation",
+    "answerable": true
+  },
+  {
+    "id": 10,
+    "question": "Can I cancel an order after it has been shipped?",
+    "expected_policy": "RDSK-POL-004",
+    "expected_section": "2. Order Cancellation",
+    "answerable": true
+  },
+  {
+    "id": 11,
+    "question": "What is the return request period after delivery?",
+    "expected_policy": "RDSK-POL-004",
+    "expected_section": "4. Product Returns",
+    "answerable": true
+  },
+  {
+    "id": 12,
+    "question": "Can the AI assistant send a response directly to a customer without agent review?",
+    "expected_policy": "RDSK-POL-005",
+    "expected_section": "6. AI-Assisted Responses",
+    "answerable": true
+  },
+  {
+    "id": 13,
+    "question": "Can the system disclose another customer's order information?",
+    "expected_policy": "RDSK-POL-005",
+    "expected_section": "2. Customer Verification",
+    "answerable": true
+  },
+  {
+    "id": 14,
+    "question": "Which courier company will deliver my order?",
+    "expected_policy": null,
+    "expected_section": null,
+    "answerable": false
+  },
+  {
+    "id": 15,
+    "question": "What exact date and time will my refund reach my bank account?",
+    "expected_policy": null,
+    "expected_section": null,
+    "answerable": false
+  },
+{
+  "id": 16,
+  "question": "Can I receive a 20% discount on my next purchase because of this issue?",
+  "expected_policy": null,
+  "expected_section": null,
+  "answerable": false
+}
+]
