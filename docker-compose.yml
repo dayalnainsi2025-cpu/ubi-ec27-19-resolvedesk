@@ -1,0 +1,53 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: resolvedesk-db
+    environment:
+      POSTGRES_USER: ${DB_USER:-resolvedesk}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-resolvedesk_local_password}
+      POSTGRES_DB: ${DB_NAME:-resolvedesk_db}
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./backend/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER:-resolvedesk} -d ${DB_NAME:-resolvedesk_db}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: resolvedesk-backend
+    environment:
+      DB_USER: ${DB_USER:-resolvedesk}
+      DB_PASSWORD: ${DB_PASSWORD:-resolvedesk_local_password}
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_NAME: ${DB_NAME:-resolvedesk_db}
+      OLLAMA_HOST: http://host.docker.internal:11434
+    ports:
+      - "8000:8000"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: resolvedesk-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
